@@ -1,0 +1,6 @@
+---
+deployment:
+  tasks:
+    - export COMPOSER_HOME=/tmp
+    - /usr/local/bin/composer install --no-dev --optimize-autoloader
+    - php artisan optimize:clear
